@@ -8,16 +8,16 @@ COPY package*.json ./
 # Copy matches-service package files
 COPY matches-service/package*.json ./matches-service/
 
-# Copy prisma schemas
-COPY prisma/ ./prisma/
+# Copy matches-service prisma schema
+COPY matches-service/prisma/ ./prisma/
 
 # Install dependencies
 RUN npm ci
 
 # Create prisma config file
-RUN echo 'module.exports = { schema: "prisma/matches/matches.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
+RUN echo 'module.exports = { schema: "prisma/schema.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
 
-# Generate prisma client for matches
+# Generate prisma client
 RUN npx prisma generate
 
 # Copy source code

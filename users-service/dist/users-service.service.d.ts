@@ -8,7 +8,7 @@ export declare class UsersServiceService {
         name: string;
         email: string;
         password: string;
-        plan: import("../../src/generated/users").$Enums.UserPlan;
+        plan: import("src/generated/client").$Enums.UserPlan;
         age: number | null;
         bio: string | null;
         interests: string[];
@@ -22,7 +22,7 @@ export declare class UsersServiceService {
         name: string;
         email: string;
         password: string;
-        plan: import("../../src/generated/users").$Enums.UserPlan;
+        plan: import("src/generated/client").$Enums.UserPlan;
         age: number | null;
         bio: string | null;
         interests: string[];
@@ -36,7 +36,7 @@ export declare class UsersServiceService {
         name: string;
         email: string;
         password: string;
-        plan: import("../../src/generated/users").$Enums.UserPlan;
+        plan: import("src/generated/client").$Enums.UserPlan;
         age: number | null;
         bio: string | null;
         interests: string[];
@@ -50,7 +50,7 @@ export declare class UsersServiceService {
         name: string;
         email: string;
         password: string;
-        plan: import("../../src/generated/users").$Enums.UserPlan;
+        plan: import("src/generated/client").$Enums.UserPlan;
         age: number | null;
         bio: string | null;
         interests: string[];
@@ -64,7 +64,7 @@ export declare class UsersServiceService {
         name: string;
         email: string;
         password: string;
-        plan: import("../../src/generated/users").$Enums.UserPlan;
+        plan: import("src/generated/client").$Enums.UserPlan;
         age: number | null;
         bio: string | null;
         interests: string[];

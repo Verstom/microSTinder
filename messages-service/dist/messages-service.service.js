@@ -51,6 +51,15 @@ let MessagesServiceService = class MessagesServiceService {
             orderBy: { createdAt: 'asc' },
         });
     }
+    async update(id, dto) {
+        await this.findOne(id);
+        return this.prisma.message.update({
+            where: { id },
+            data: {
+                content: dto.content,
+            },
+        });
+    }
     async remove(id) {
         await this.findOne(id);
         return this.prisma.message.delete({

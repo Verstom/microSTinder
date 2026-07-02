@@ -8,16 +8,16 @@ COPY package*.json ./
 # Copy interactions-service package files
 COPY interactions-service/package*.json ./interactions-service/
 
-# Copy prisma schemas
-COPY prisma/ ./prisma/
+# Copy interactions-service prisma schema
+COPY interactions-service/prisma/ ./prisma/
 
 # Install dependencies
 RUN npm ci
 
 # Create prisma config file
-RUN echo 'module.exports = { schema: "prisma/interactions/interactions.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
+RUN echo 'module.exports = { schema: "prisma/schema.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
 
-# Generate prisma client for interactions
+# Generate prisma client
 RUN npx prisma generate
 
 # Copy source code

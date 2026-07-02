@@ -8,16 +8,16 @@ COPY package*.json ./
 # Copy users-service package files
 COPY users-service/package*.json ./users-service/
 
-# Copy prisma schemas
-COPY prisma/ ./prisma/
+# Copy users-service prisma schema
+COPY users-service/prisma/ ./prisma/
 
 # Install dependencies
 RUN npm ci
 
 # Create prisma config file
-RUN echo 'module.exports = { schema: "prisma/users/users.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
+RUN echo 'module.exports = { schema: "prisma/schema.prisma", datasource: { url: process.env.DATABASE_URL } };' > prisma.config.js
 
-# Generate prisma client for users
+# Generate prisma client
 RUN npx prisma generate
 
 # Copy source code

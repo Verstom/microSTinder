@@ -5,10 +5,12 @@ import {
   Get,
   Param,
   ParseIntPipe,
+  Patch,
   Post,
 } from '@nestjs/common';
 import { MessagesServiceService } from './messages-service.service';
 import { CreateMessageDto } from './dto/create-message.dto';
+import { UpdateMessageDto } from './dto/update-message.dto';
 
 @Controller('messages')
 export class MessagesServiceController {
@@ -37,6 +39,14 @@ export class MessagesServiceController {
   @Get('sender/:senderId')
   findBySender(@Param('senderId', ParseIntPipe) senderId: number) {
     return this.messagesService.findBySender(senderId);
+  }
+
+  @Patch(':id')
+  update(
+    @Param('id', ParseIntPipe) id: number,
+    @Body() dto: UpdateMessageDto,
+  ) {
+    return this.messagesService.update(id, dto);
   }
 
   @Delete(':id')

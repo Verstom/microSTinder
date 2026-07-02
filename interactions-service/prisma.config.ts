@@ -3,9 +3,9 @@ import { defineConfig } from 'prisma/config';
 
 // Configuración de Prisma para interactions-service
 // Base de datos: interactions_db
-// Esquema:       ../prisma/interactions/interactions.prisma
+// Esquema:       prisma/schema.prisma
 export default defineConfig({
-  schema: '../prisma/interactions/interactions.prisma',
+  schema: 'prisma/schema.prisma',
   datasource: {
     url: process.env.DATABASE_URL,
   },

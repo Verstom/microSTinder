@@ -31,7 +31,7 @@ model User {
   location  String?
   photos    String[] @default([])
   createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  updatedAt DateTime @default(now()) @updatedAt
 
   roles UserRole[]
 }
@@ -43,7 +43,7 @@ model Role {
   users       UserRole[]
   permissions RolePermission[]
   createdAt   DateTime         @default(now())
-  updatedAt   DateTime         @updatedAt
+  updatedAt   DateTime         @default(now()) @updatedAt
 }
 
 model Permission {
@@ -54,7 +54,7 @@ model Permission {
   description String?
   roles       RolePermission[]
   createdAt   DateTime         @default(now())
-  updatedAt   DateTime         @updatedAt
+  updatedAt   DateTime         @default(now()) @updatedAt
 
   @@unique([resource, action])
 }

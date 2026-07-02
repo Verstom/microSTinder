@@ -12,9 +12,9 @@ export declare class SubscriptionsServiceController {
     }[];
     create(dto: CreateSubscriptionDto): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;
@@ -22,9 +22,9 @@ export declare class SubscriptionsServiceController {
     }>;
     findAll(): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;
@@ -32,9 +32,9 @@ export declare class SubscriptionsServiceController {
     }[]>;
     findByUser(userId: number): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;
@@ -42,9 +42,9 @@ export declare class SubscriptionsServiceController {
     }[]>;
     findOne(id: number): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;
@@ -52,9 +52,9 @@ export declare class SubscriptionsServiceController {
     }>;
     update(id: number, dto: UpdateSubscriptionDto): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;
@@ -62,9 +62,9 @@ export declare class SubscriptionsServiceController {
     }>;
     remove(id: number): Promise<{
         userId: number;
-        plan: import("../../src/generated/subscriptions").$Enums.SubscriptionPlan;
+        plan: import("src/generated/client").$Enums.SubscriptionPlan;
         endsAt: Date | null;
-        status: import("../../src/generated/subscriptions").$Enums.SubscriptionStatus;
+        status: import("src/generated/client").$Enums.SubscriptionStatus;
         startedAt: Date;
         createdAt: Date;
         updatedAt: Date;

@@ -16,6 +16,7 @@ exports.MessagesServiceController = void 0;
 const common_1 = require("@nestjs/common");
 const messages_service_service_1 = require("./messages-service.service");
 const create_message_dto_1 = require("./dto/create-message.dto");
+const update_message_dto_1 = require("./dto/update-message.dto");
 let MessagesServiceController = class MessagesServiceController {
     constructor(messagesService) {
         this.messagesService = messagesService;
@@ -34,6 +35,9 @@ let MessagesServiceController = class MessagesServiceController {
     }
     findBySender(senderId) {
         return this.messagesService.findBySender(senderId);
+    }
+    update(id, dto) {
+        return this.messagesService.update(id, dto);
     }
     remove(id) {
         return this.messagesService.remove(id);
@@ -74,6 +78,14 @@ __decorate([
     __metadata("design:paramtypes", [Number]),
     __metadata("design:returntype", void 0)
 ], MessagesServiceController.prototype, "findBySender", null);
+__decorate([
+    (0, common_1.Patch)(':id'),
+    __param(0, (0, common_1.Param)('id', common_1.ParseIntPipe)),
+    __param(1, (0, common_1.Body)()),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [Number, update_message_dto_1.UpdateMessageDto]),
+    __metadata("design:returntype", void 0)
+], MessagesServiceController.prototype, "update", null);
 __decorate([
     (0, common_1.Delete)(':id'),
     __param(0, (0, common_1.Param)('id', common_1.ParseIntPipe)),

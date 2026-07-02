@@ -1,5 +1,5 @@
 import { OnModuleDestroy, OnModuleInit } from '@nestjs/common';
-import { PrismaClient } from '../../../src/generated/users';
+import { PrismaClient } from '../generated/client';
 export declare class UsersPrismaService extends PrismaClient implements OnModuleInit, OnModuleDestroy {
     constructor();
     onModuleInit(): Promise<void>;

@@ -3,9 +3,9 @@ import { defineConfig } from 'prisma/config';
 
 // Configuración de Prisma para subscriptions-service
 // Base de datos: subscriptions_db
-// Esquema:       ../prisma/subscriptions/subscriptions.prisma
+// Esquema:       prisma/schema.prisma
 export default defineConfig({
-  schema: '../prisma/subscriptions/subscriptions.prisma',
+  schema: 'prisma/schema.prisma',
   datasource: {
     url: process.env.DATABASE_URL,
   },

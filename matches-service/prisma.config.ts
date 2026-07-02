@@ -3,9 +3,9 @@ import { defineConfig } from 'prisma/config';
 
 // Configuración de Prisma para matches-service
 // Base de datos: matches_db
-// Esquema:       ../prisma/matches/matches.prisma
+// Esquema:       prisma/schema.prisma
 export default defineConfig({
-  schema: '../prisma/matches/matches.prisma',
+  schema: 'prisma/schema.prisma',
   datasource: {
     url: process.env.DATABASE_URL,
   },

@@ -98,12 +98,11 @@ services:
     ports:
       - "3000:3000"
     environment:
-      DATABASE_URL: postgresql://postgres:postgres@postgres:5432/postgres
-      USERS_DATABASE_URL: postgresql://postgres:postgres@postgres:5432/users_db
-      INTERACTIONS_DATABASE_URL: postgresql://postgres:postgres@postgres:5432/interactions_db
-      MATCHES_DATABASE_URL: postgresql://postgres:postgres@postgres:5432/matches_db
-      MESSAGES_DATABASE_URL: postgresql://postgres:postgres@postgres:5432/messages_db
-      SUBSCRIPTIONS_DATABASE_URL: postgresql://postgres:postgres@postgres:5432/subscriptions_db
+      USERS_SERVICE_URL: http://users-service:3001
+      INTERACTIONS_SERVICE_URL: http://interactions-service:3002
+      MATCHES_SERVICE_URL: http://matches-service:3003
+      MESSAGES_SERVICE_URL: http://messages-service:3004
+      SUBSCRIPTIONS_SERVICE_URL: http://subscriptions-service:3005
       JWT_SECRET: super-secret-change-this
       PORT: 3000
     depends_on:

@@ -6,7 +6,7 @@ export declare class InteractionsServiceController {
     create(dto: CreateInteractionDto): Promise<{
         fromUserId: number;
         toUserId: number;
-        type: import("../../src/generated/interactions").$Enums.InteractionType;
+        type: import("src/generated/client").$Enums.InteractionType;
         id: number;
         createdAt: Date;
         updatedAt: Date;
@@ -14,7 +14,7 @@ export declare class InteractionsServiceController {
     findAll(): Promise<{
         fromUserId: number;
         toUserId: number;
-        type: import("../../src/generated/interactions").$Enums.InteractionType;
+        type: import("src/generated/client").$Enums.InteractionType;
         id: number;
         createdAt: Date;
         updatedAt: Date;
@@ -22,7 +22,7 @@ export declare class InteractionsServiceController {
     findByUser(userId: number): Promise<{
         fromUserId: number;
         toUserId: number;
-        type: import("../../src/generated/interactions").$Enums.InteractionType;
+        type: import("src/generated/client").$Enums.InteractionType;
         id: number;
         createdAt: Date;
         updatedAt: Date;
@@ -30,7 +30,7 @@ export declare class InteractionsServiceController {
     findReceivedByUser(userId: number): Promise<{
         fromUserId: number;
         toUserId: number;
-        type: import("../../src/generated/interactions").$Enums.InteractionType;
+        type: import("src/generated/client").$Enums.InteractionType;
         id: number;
         createdAt: Date;
         updatedAt: Date;
@@ -38,7 +38,7 @@ export declare class InteractionsServiceController {
     remove(id: number): Promise<{
         fromUserId: number;
         toUserId: number;
-        type: import("../../src/generated/interactions").$Enums.InteractionType;
+        type: import("src/generated/client").$Enums.InteractionType;
         id: number;
         createdAt: Date;
         updatedAt: Date;

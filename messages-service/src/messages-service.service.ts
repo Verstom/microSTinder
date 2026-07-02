@@ -1,6 +1,7 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { MessagesPrismaService } from './prisma/messages-prisma.service';
 import { CreateMessageDto } from './dto/create-message.dto';
+import { UpdateMessageDto } from './dto/update-message.dto';
 
 @Injectable()
 export class MessagesServiceService {
@@ -45,6 +46,17 @@ export class MessagesServiceService {
     return this.prisma.message.findMany({
       where: { senderId },
       orderBy: { createdAt: 'asc' },
+    });
+  }
+
+  async update(id: number, dto: UpdateMessageDto) {
+    await this.findOne(id);
+
+    return this.prisma.message.update({
+      where: { id },
+      data: {
+        content: dto.content,
+      },
     });
   }
 

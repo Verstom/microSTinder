@@ -1,0 +1,26 @@
+generator client {
+  provider        = "prisma-client-js"
+  output          = "../src/generated/client"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ===================================================================
+// MESSAGES SERVICE SCHEMA
+// Base de datos: messages_db  |  Puerto: 3004
+// Solo usuarios con un Match activo pueden enviarse mensajes.
+// ===================================================================
+
+model Message {
+  id        Int      @id @default(autoincrement())
+  matchId   Int
+  senderId  Int
+  content   String
+  createdAt DateTime @default(now())
+
+  @@index([matchId])
+  @@index([senderId])
+}

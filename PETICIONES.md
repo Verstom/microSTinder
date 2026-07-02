@@ -232,16 +232,14 @@ Esta guía contiene la documentación de las peticiones para interactuar con la 
 * **Body (JSON):**
   ```json
   {
-    "userId": 1,
-    "plan": "GOLD"
+    "planName": "GOLD"
   }
   ```
-  *(Planes permitidos: `FREE`, `PREMIUM`, `GOLD`)*
 * **curl:**
   ```bash
   curl -X POST http://localhost:3000/subscriptions \
     -H "Content-Type: application/json" \
-    -d '{"userId": 1, "plan": "GOLD"}'
+    -d '{"planName": "GOLD"}'
   ```
 
 #### Modificar Plan de Suscripción (PATCH)
@@ -250,14 +248,14 @@ Esta guía contiene la documentación de las peticiones para interactuar con la 
 * **Body (JSON):**
   ```json
   {
-    "plan": "PREMIUM"
+    "planName": "PREMIUM"
   }
   ```
 * **curl:**
   ```bash
   curl -X PATCH http://localhost:3000/subscriptions/1 \
     -H "Content-Type: application/json" \
-    -d '{"plan": "PREMIUM"}'
+    -d '{"planName": "PREMIUM"}'
   ```
 
 ---

@@ -11,9 +11,9 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.MessagesPrismaService = void 0;
 const common_1 = require("@nestjs/common");
-const messages_1 = require("../../../src/generated/messages");
+const client_1 = require("../generated/client");
 const adapter_pg_1 = require("@prisma/adapter-pg");
-let MessagesPrismaService = class MessagesPrismaService extends messages_1.PrismaClient {
+let MessagesPrismaService = class MessagesPrismaService extends client_1.PrismaClient {
     constructor() {
         const connectionString = process.env.MESSAGES_DATABASE_URL || process.env.DATABASE_URL;
         if (!connectionString) {

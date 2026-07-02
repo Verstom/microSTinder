@@ -35,7 +35,7 @@ model Subscription {
   startedAt DateTime           @default(now())
   endsAt    DateTime?
   createdAt DateTime           @default(now())
-  updatedAt DateTime           @updatedAt
+  updatedAt DateTime           @default(now()) @updatedAt
 
   @@index([userId])
   @@index([status])

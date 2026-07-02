@@ -1,5 +1,6 @@
 import { MessagesPrismaService } from './prisma/messages-prisma.service';
 import { CreateMessageDto } from './dto/create-message.dto';
+import { UpdateMessageDto } from './dto/update-message.dto';
 export declare class MessagesServiceService {
     private readonly prisma;
     constructor(prisma: MessagesPrismaService);
@@ -38,6 +39,13 @@ export declare class MessagesServiceService {
         createdAt: Date;
         id: number;
     }[]>;
+    update(id: number, dto: UpdateMessageDto): Promise<{
+        matchId: number;
+        senderId: number;
+        content: string;
+        createdAt: Date;
+        id: number;
+    }>;
     remove(id: number): Promise<{
         matchId: number;
         senderId: number;
